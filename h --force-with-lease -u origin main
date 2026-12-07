@@ -1,0 +1,37 @@
+[33m1f48607[m[33m ([m[1;36mHEAD -> [m[1;32mmain[m[33m)[m Build Nexaimer company website
+ .gitignore                                     |   41 [32m+[m
+ AGENTS.md                                      |   38 [32m+[m
+ README.md                                      |   36 [32m+[m
+ eslint.config.mjs                              |   18 [32m+[m
+ next.config.ts                                 |   18 [32m+[m
+ package-lock.json                              | 6712 [32m++++++++++++++++++++++++[m
+ package.json                                   |   27 [32m+[m
+ public/20250311_233905.png                     |  Bin [31m0[m -> [32m469431[m bytes
+ public/Nexa.png                                |  Bin [31m0[m -> [32m33163[m bytes
+ public/Nexora.png                              |  Bin [31m0[m -> [32m38019[m bytes
+ public/favicon_io/android-chrome-192x192.png   |  Bin [31m0[m -> [32m11868[m bytes
+ public/favicon_io/android-chrome-512x512.png   |  Bin [31m0[m -> [32m33163[m bytes
+ public/favicon_io/apple-touch-icon.png         |  Bin [31m0[m -> [32m10722[m bytes
+ public/favicon_io/favicon-16x16.png            |  Bin [31m0[m -> [32m531[m bytes
+ public/favicon_io/favicon-32x32.png            |  Bin [31m0[m -> [32m1062[m bytes
+ public/favicon_io/favicon.ico                  |  Bin [31m0[m -> [32m15406[m bytes
+ public/favicon_io/site.webmanifest             |    1 [32m+[m
+ public/favicon_logo/android-chrome-192x192.png |  Bin [31m0[m -> [32m11200[m bytes
+ public/favicon_logo/android-chrome-512x512.png |  Bin [31m0[m -> [32m32368[m bytes
+ public/favicon_logo/apple-touch-icon.png       |  Bin [31m0[m -> [32m10164[m bytes
+ public/favicon_logo/favicon-16x16.png          |  Bin [31m0[m -> [32m501[m bytes
+ public/favicon_logo/favicon-32x32.png          |  Bin [31m0[m -> [32m1028[m bytes
+ public/favicon_logo/favicon.ico                |  Bin [31m0[m -> [32m15406[m bytes
+ public/favicon_logo/site.webmanifest           |    1 [32m+[m
+ public/file.svg                                |    1 [32m+[m
+ public/globe.svg                               |    1 [32m+[m
+ public/nexaimer logo.png                       |  Bin [31m0[m -> [32m54281[m bytes
+ public/next.svg                                |    1 [32m+[m
+ public/vercel.svg                              |    1 [32m+[m
+ public/window.svg                              |    1 [32m+[m
+ src/app/favicon.ico                            |  Bin [31m0[m -> [32m15406[m bytes
+ src/app/globals.css                            | 2368 [32m+++++++++[m
+ src/app/layout.tsx                             |   29 [32m+[m
+ src/app/page.tsx                               | 1076 [32m++++[m
+ tsconfig.json                                  |   34 [32m+[m
+ 35 files changed, 10404 insertions(+)
